@@ -14,6 +14,8 @@ New to the nodes? Open the **[complete node user guide](docs/node-user-guide.md)
 
 ## Video tutorial
 
+[![Watch the ContextWeave tutorial](https://img.youtube.com/vi/oGr0s3SErso/hqdefault.jpg)](https://youtu.be/oGr0s3SErso)
+
 Watch the [ContextWeave tutorial](https://youtu.be/oGr0s3SErso) to learn how to install the nodes and build a local RAG flow with Node-RED and Ollama.
 
 ## Getting started
