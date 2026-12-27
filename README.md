@@ -12,6 +12,10 @@ ContextWeave is a set of Node-RED nodes for answering questions using your own d
 
 New to the nodes? Open the **[complete node user guide](docs/node-user-guide.md)** for recommended flows, configuration decisions, every node option, production guidance and troubleshooting.
 
+## Video tutorial
+
+Watch the [ContextWeave tutorial](https://youtu.be/oGr0s3SErso) to learn how to install the nodes and build a local RAG flow with Node-RED and Ollama.
+
 ## Getting started
 
 1. Use Node.js 24.14+ with SQLite FTS5 support and Node-RED 5.0.10+. From your Node-RED user directory, run `npm install node-red-contrib-context-weave` and restart Node-RED.
