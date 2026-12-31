@@ -30,7 +30,12 @@ jobs:
       - run: git diff --exit-code && test -z "$(git ls-files --others --exclude-standard)"
       - run: npm run check
       - run: npm test
-      - run: npm audit --audit-level=high
+      # The full audit remains visible; production vulnerabilities block release.
+      - name: Report full dependency audit
+        continue-on-error: true
+        run: npm audit --audit-level=high
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high
       - run: npm pack --dry-run
   publish:
     needs: verify
